@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.4 — preview (in preparation)
+## 0.1.4 — public preview (29 Dec 2026)
 
 - Public release channel with verified APK downloads and explicit Android installation.
 - Keep all existing voice settings, model selection and pairing.
