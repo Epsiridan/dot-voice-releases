@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.6 - public preview (29 Dec 2026)
+
+- New native Pocket Observatory interface with Air, Connection and Settings tabs.
+- All existing calibration, model downloads, pairing, confirmation, diagnostics and updater functions retained.
+- Improved accessibility, touch targets and Android system bar handling. Device testing remains in progress.
+
 ## 0.1.5 — public preview (29 Dec 2026)
 
 - Six-phrase contextual calibration, explicit review of name aliases and constrained GigaAM wake refinement.
