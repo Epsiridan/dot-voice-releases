@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.7 - public preview (29 Dec 2026)
+
+- Safely pause the microphone to change models; optional automatic listening on app open.
+- Three delivery modes: explicit confirmation (default), immediate opt-in, or 3-30 second local notification countdown with Send and Decline.
+- Automatic modes require a validated final phrase; uncertain matches still require confirmation.
+- Encrypted local history of the five most recent accepted commands, with Clear. No audio uploads.
+- Host regression and model import tests passed; physical phone QA is pending.
+
 ## 0.1.6 - public preview (29 Dec 2026)
 
 - New native Pocket Observatory interface with Air, Connection and Settings tabs.

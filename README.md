@@ -23,6 +23,6 @@
 
 ## English
 
-Dot Voice is an independent Android companion for personal ChatGPT Dots. It recognizes speech on-device, requires a confirmation for each voice command and relays confirmed text to the owner's Dotmail address through a personal bridge. Replies stay in ChatGPT. The optional GigaAM model runs locally; no audio is uploaded.
+Dot Voice is an independent Android companion for personal ChatGPT Dots. It recognizes speech on-device, defaults to explicit confirmation for each voice command (with opt-in immediate or notification-countdown modes) and relays validated text to the owner's Dotmail address through a personal bridge. Replies stay in ChatGPT. The optional GigaAM model runs locally; no audio is uploaded.
 
-Version 0.1.6 introduces the Pocket Observatory interface: Air, Connection, and Settings. Download the signed APK from [Releases](https://github.com/Epsiridan/dot-voice-releases/releases), then follow [Setup](SETUP.md). See [Security](SECURITY.md) and [Changelog](CHANGELOG.md). This repository hosts public test builds and documentation only; application source is not published here. Dot Voice is not affiliated with or endorsed by OpenAI.
+The Pocket Observatory interface has Air, Connection, and Settings. Version 0.1.7 adds safe model switching, optional automatic listening, three delivery modes, and encrypted last-five command history. Download the signed APK from [Releases](https://github.com/Epsiridan/dot-voice-releases/releases), then follow [Setup](SETUP.md). See [Security](SECURITY.md) and [Changelog](CHANGELOG.md). This repository hosts public test builds and documentation only; application source is not published here. Dot Voice is not affiliated with or endorsed by OpenAI.
