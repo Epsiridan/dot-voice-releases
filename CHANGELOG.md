@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.9 - public preview (29 Dec 2026)
+
+- Fixed a hidden final Android Activity method collision that prevented 0.1.8 opening on Android 17. Use 0.1.9 instead of 0.1.8.
+- Preserves refactored architecture, settings, calibration and installed models. Added Android framework compatibility checks, startup recovery and crash-safe local diagnostics.
+- Physical Android 17 device: cold/warm launch, all tabs, model switching, foreground microphone, command review/cancel, delivery options and end-to-end manual relay delivery passed. Spoken confirmation and real voice accuracy remain user QA.
+
 ## 0.1.8 - public preview (29 Dec 2026)
 
 - Behavior-preserving architecture refactor: separate voice lifecycle, typed settings, command state, UI modules, notifications and transport.
