@@ -1,0 +1,19 @@
+# Changelog
+
+## 0.1.4 — preview (in preparation)
+
+- Public release channel with verified APK downloads and explicit Android installation.
+- Keep all existing voice settings, model selection and pairing.
+
+## 0.1.3 — private development preview
+
+- Optional on-device GigaAM second pass, direct model download and ZIP import.
+- Personal name calibration, model selection and trusted Vosk ZIP support.
+- Lightweight built-in Vosk remains available.
+
+## 0.1.2 and earlier — private development previews
+
+- Offline wake phrase, explicit voice confirmation, personal mail bridge.
+- Manual connection tests, status feedback and voice diagnostics.
+
+Actual device performance and compatibility are verified progressively; preview releases may contain bugs.
