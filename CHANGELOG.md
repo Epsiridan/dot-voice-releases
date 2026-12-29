@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.8 - public preview (29 Dec 2026)
+
+- Behavior-preserving architecture refactor: separate voice lifecycle, typed settings, command state, UI modules, notifications and transport.
+- 420 counted host checks; measured coverage of 20 pure logical classes: 98.7% lines and 90.1% branches (not whole-app coverage).
+- Existing pairing, models, calibration, visual design and settings retained. Physical phone QA remains pending.
+
 ## 0.1.7 - public preview (29 Dec 2026)
 
 - Safely pause the microphone to change models; optional automatic listening on app open.
