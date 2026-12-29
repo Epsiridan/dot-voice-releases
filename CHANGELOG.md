@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.5 — public preview (29 Dec 2026)
+
+- Six-phrase contextual calibration, explicit review of name aliases and constrained GigaAM wake refinement.
+- First-launch choice; all speech model weights downloaded separately or imported. Existing installations reused.
+- Smaller APK with no bundled speech weights; previous signed installer/update and command flow retained.
+
 ## 0.1.4 — public preview (29 Dec 2026)
 
 - Public release channel with verified APK downloads and explicit Android installation.
